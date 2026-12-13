@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Windows 10 or 11 — переключатель интерфейса</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f3f3f3;
+    color: #1a1a1a;
+  }
+  .hero {
+    background: linear-gradient(135deg, #0063b1 0%, #0078d4 100%);
+    color: #fff;
+    padding: 48px 24px 72px;
+  }
+  .hero-inner {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  .logo { margin-bottom: 20px; }
+  .hero h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+  .hero p {
+    font-size: 19px;
+    line-height: 1.55;
+    max-width: 560px;
+    opacity: 0.95;
+  }
+  .container {
+    max-width: 760px;
+    margin: -40px auto 0;
+    padding: 0 24px 40px;
+  }
+  .card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    padding: 28px 32px;
+    margin-bottom: 24px;
+  }
+  .card h2 {
+    font-size: 22px;
+    color: #0063b1;
+    margin-bottom: 16px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #0078d4;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 4px;
+    transition: background 0.15s;
+  }
+  .btn:hover { background: #106ebe; }
+  .btn svg { flex-shrink: 0; }
+  .card ul {
+    margin: 0 0 0 20px;
+    line-height: 1.7;
+    font-size: 16px;
+  }
+  .note {
+    border-left: 4px solid #ffb900;
+    background: #fff8e1;
+    padding: 14px 18px;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  footer {
+    text-align: center;
+    color: #888;
+    font-size: 13px;
+    padding: 24px 0 36px;
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="logo">
+      <svg width="56" height="56" viewBox="0 0 56 56">
+        <rect x="2" y="2" width="24" height="24" rx="2" fill="#f25022"/>
+        <rect x="30" y="2" width="24" height="24" rx="2" fill="#7fba00"/>
+        <rect x="2" y="30" width="24" height="24" rx="2" fill="#00a4ef"/>
+        <rect x="30" y="30" width="24" height="24" rx="2" fill="#ffb900"/>
+      </svg>
+    </div>
+    <h1>Windows 10 or 11</h1>
+    <p>Простой переключатель интерфейса: две кнопки — и Проводник с панелью задач меняют облик между Windows 10 и Windows 11.</p>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Скачать средство установки Windows 10</h2>
+    <a class="btn" href="./Windows 10 or 11.zip" download>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3v12"/><path d="M6 11l6 6 6-6"/><path d="M4 21h16"/>
+      </svg>
+      Скачать средство установки Windows 10 (.zip)
+    </a>
+  </div>
+
+  <div class="card">
+    <h2>Как это работает</h2>
+    <ul>
+      <li>В архиве лежит SwitchExplorer.exe и два файла настроек: win-10.reg и win-11.reg.</li>
+      <li>Запустите exe от имени администратора и выберите интерфейс.</li>
+      <li>Программа применяет выбранные настройки и перезапускает Проводник.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Важно знать</h2>
+    <div class="note">
+      Перед переключением сделайте точку восстановления системы: программа меняет настройки реестра.
+    </div>
+  </div>
+
+  <footer>Файлы релиза доступны в разделе Releases репозитория.</footer>
+
+</div>
+
+</body>
+</html>
